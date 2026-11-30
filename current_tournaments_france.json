@@ -24,30 +24,6 @@
   },
   {
     "club": {
-      "code": "62130391",
-      "lat": 43.38408,
-      "libelle": "TENNIS CLUB PEYPIN",
-      "lng": 5.580274
-    },
-    "dateDebut": "2026-11-28",
-    "dateFin": "2026-11-29",
-    "distance": 140303.1,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82699484",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "BT 100 MOUSTACHE PEYPIN",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "BEACH",
-    "tournoiInterne": null,
-    "ville": "PEYPIN"
-  },
-  {
-    "club": {
       "code": "62130611",
       "lat": 43.25511,
       "libelle": "BEACH TENNIS MARSEILLE",
@@ -216,6 +192,29 @@
   },
   {
     "club": {
+      "code": "62840072",
+      "lat": 43.694275,
+      "libelle": "TENNIS CLUB PERTUIS",
+      "lng": 5.501843
+    },
+    "dateDebut": "2026-12-20",
+    "dateFin": "2026-12-20",
+    "distance": 141502.86,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82720086",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "BT 250 Pertuis Mixte Noël ",
+    "naturesEpreuves": [
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "PERTUIS"
+  },
+  {
+    "club": {
       "code": "57770045",
       "lat": 48.396294,
       "libelle": "CHAMPAGNE SUR SEINE TENNIS CLUB",
@@ -236,6 +235,31 @@
     "pratique": "BEACH",
     "tournoiInterne": null,
     "ville": "CHAMPAGNE SUR SEINE"
+  },
+  {
+    "club": {
+      "code": "51890046",
+      "lat": 47.975513,
+      "libelle": "JOIGNY U.S.",
+      "lng": 3.419903
+    },
+    "dateDebut": "2027-01-30",
+    "dateFin": "2027-01-31",
+    "distance": 141544.55,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82712052",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Tournoi d'hiver Beach Joigny",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "JOIGNY"
   },
   {
     "club": {
