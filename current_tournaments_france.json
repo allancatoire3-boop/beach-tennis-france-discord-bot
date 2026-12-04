@@ -24,6 +24,30 @@
   },
   {
     "club": {
+      "code": "60340701",
+      "lat": 43.527554,
+      "libelle": "PALAVAS BEACH TENNIS",
+      "lng": 3.932866
+    },
+    "dateDebut": "2026-12-05",
+    "dateFin": "2026-12-05",
+    "distance": 118876.85,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82706079",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "BT100 DECEMBER",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "PALAVAS LES FLOTS"
+  },
+  {
+    "club": {
       "code": "62130611",
       "lat": 43.25511,
       "libelle": "BEACH TENNIS MARSEILLE",
