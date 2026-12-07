@@ -24,29 +24,6 @@
   },
   {
     "club": {
-      "code": "62130611",
-      "lat": 43.25511,
-      "libelle": "BEACH TENNIS MARSEILLE",
-      "lng": 5.4051
-    },
-    "dateDebut": "2026-12-06",
-    "dateFin": "2026-12-06",
-    "distance": 158128.12,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82690840",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "BT250 Mixte Desautel Marseille (Après-midi)",
-    "naturesEpreuves": [
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "BEACH",
-    "tournoiInterne": null,
-    "ville": "MARSEILLE 09"
-  },
-  {
-    "club": {
       "code": "51890046",
       "lat": 47.975513,
       "libelle": "JOIGNY U.S.",
