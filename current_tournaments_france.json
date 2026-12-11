@@ -239,6 +239,78 @@
   },
   {
     "club": {
+      "code": "62130611",
+      "lat": 43.25511,
+      "libelle": "BEACH TENNIS MARSEILLE",
+      "lng": 5.4051
+    },
+    "dateDebut": "2027-01-10",
+    "dateFin": "2027-01-10",
+    "distance": 158128.12,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82723537",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "BT100 Hommes / Dames",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "MARSEILLE 09"
+  },
+  {
+    "club": {
+      "code": "62830459",
+      "lat": 43.107178,
+      "libelle": "BEACH TENNIS VAROIS",
+      "lng": 5.950264
+    },
+    "dateDebut": "2027-01-17",
+    "dateFin": "2027-01-17",
+    "distance": 125393.14,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82725957",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "BT 100 du nouvel an ",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "TOULON"
+  },
+  {
+    "club": {
+      "code": "62130004",
+      "lat": 43.300587,
+      "libelle": "TENNIS PARK MARSEILLE",
+      "lng": 5.49311
+    },
+    "dateDebut": "2027-01-23",
+    "dateFin": "2027-01-24",
+    "distance": 149753.22,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82723460",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "BT 500 au Tennis Park",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "MARSEILLE"
+  },
+  {
+    "club": {
       "code": "51890046",
       "lat": 47.975513,
       "libelle": "JOIGNY U.S.",
@@ -307,6 +379,30 @@
     "pratique": "BEACH",
     "tournoiInterne": null,
     "ville": "PERTUIS"
+  },
+  {
+    "club": {
+      "code": "62830459",
+      "lat": 43.107178,
+      "libelle": "BEACH TENNIS VAROIS",
+      "lng": 5.950264
+    },
+    "dateDebut": "2027-02-06",
+    "dateFin": "2027-02-06",
+    "distance": 125393.14,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82725963",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "BT 250 carnavalesque",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "TOULON"
   },
   {
     "club": {
@@ -402,6 +498,29 @@
     "pratique": "BEACH",
     "tournoiInterne": null,
     "ville": "NARBONNE"
+  },
+  {
+    "club": {
+      "code": "62130611",
+      "lat": 43.25511,
+      "libelle": "BEACH TENNIS MARSEILLE",
+      "lng": 5.4051
+    },
+    "dateDebut": "2027-02-28",
+    "dateFin": "2027-02-28",
+    "distance": 158128.12,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82723542",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "BT250 Mixte Marseille",
+    "naturesEpreuves": [
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "MARSEILLE 09"
   },
   {
     "club": {
