@@ -24,31 +24,6 @@
   },
   {
     "club": {
-      "code": "51890046",
-      "lat": 47.975513,
-      "libelle": "JOIGNY U.S.",
-      "lng": 3.419903
-    },
-    "dateDebut": "2026-12-12",
-    "dateFin": "2026-12-12",
-    "distance": 141544.55,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82686026",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "Tournoi Beach Raclette",
-    "naturesEpreuves": [
-      "DD",
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "BEACH",
-    "tournoiInterne": null,
-    "ville": "JOIGNY"
-  },
-  {
-    "club": {
       "code": "60110002",
       "lat": 43.18411,
       "libelle": "ASS NARBONNAISE DE TENNIS",
@@ -71,54 +46,6 @@
     "pratique": "BEACH",
     "tournoiInterne": null,
     "ville": "NARBONNE"
-  },
-  {
-    "club": {
-      "code": "62830459",
-      "lat": 43.107178,
-      "libelle": "BEACH TENNIS VAROIS",
-      "lng": 5.950264
-    },
-    "dateDebut": "2026-12-12",
-    "dateFin": "2026-12-12",
-    "distance": 125393.14,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82686794",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "BT250 de la Mère Noël",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "BEACH",
-    "tournoiInterne": null,
-    "ville": "TOULON"
-  },
-  {
-    "club": {
-      "code": "62830459",
-      "lat": 43.107178,
-      "libelle": "BEACH TENNIS VAROIS",
-      "lng": 5.950264
-    },
-    "dateDebut": "2026-12-12",
-    "dateFin": "2026-12-12",
-    "distance": 125393.14,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82721799",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "BT100 de la Mère Noël",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "BEACH",
-    "tournoiInterne": null,
-    "ville": "TOULON"
   },
   {
     "club": {
