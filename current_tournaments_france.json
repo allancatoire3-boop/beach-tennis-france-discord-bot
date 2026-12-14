@@ -49,30 +49,6 @@
   },
   {
     "club": {
-      "code": "542B0721",
-      "lat": 42.64291,
-      "libelle": "MARANA BEACH TENNIS",
-      "lng": 9.459971
-    },
-    "dateDebut": "2026-12-12",
-    "dateFin": "2026-12-13",
-    "distance": 6093.206,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82710099",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "Beachy Secret Santa",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "BEACH",
-    "tournoiInterne": null,
-    "ville": "FURIANI"
-  },
-  {
-    "club": {
       "code": "52L01000",
       "lat": 48.201687,
       "libelle": "LIGUE BRETAGNE TENNIS",
@@ -143,6 +119,29 @@
   },
   {
     "club": {
+      "code": "542B0721",
+      "lat": 42.64291,
+      "libelle": "MARANA BEACH TENNIS",
+      "lng": 9.459971
+    },
+    "dateDebut": "2027-01-09",
+    "dateFin": "2027-01-10",
+    "distance": 6093.206,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82724139",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Le mixte des Rois et des Reines",
+    "naturesEpreuves": [
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "FURIANI"
+  },
+  {
+    "club": {
       "code": "57770045",
       "lat": 48.396294,
       "libelle": "CHAMPAGNE SUR SEINE TENNIS CLUB",
@@ -163,30 +162,6 @@
     "pratique": "BEACH",
     "tournoiInterne": null,
     "ville": "CHAMPAGNE SUR SEINE"
-  },
-  {
-    "club": {
-      "code": "62130611",
-      "lat": 43.25511,
-      "libelle": "BEACH TENNIS MARSEILLE",
-      "lng": 5.4051
-    },
-    "dateDebut": "2027-01-10",
-    "dateFin": "2027-01-10",
-    "distance": 158128.12,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82723537",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "BT100 Hommes / Dames",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "BEACH",
-    "tournoiInterne": null,
-    "ville": "MARSEILLE 09"
   },
   {
     "club": {
