@@ -189,6 +189,29 @@
   },
   {
     "club": {
+      "code": "51210383",
+      "lat": 47.329872,
+      "libelle": "BEACH TENNIS DIJON",
+      "lng": 4.998089
+    },
+    "dateDebut": "2027-01-23",
+    "dateFin": "2027-01-23",
+    "distance": 174559.45,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82709384",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Tournoi des rois et reines (mixte)",
+    "naturesEpreuves": [
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "DIJON"
+  },
+  {
+    "club": {
       "code": "62130004",
       "lat": 43.300587,
       "libelle": "TENNIS PARK MARSEILLE",
@@ -355,6 +378,30 @@
   },
   {
     "club": {
+      "code": "51210383",
+      "lat": 47.329872,
+      "libelle": "BEACH TENNIS DIJON",
+      "lng": 4.998089
+    },
+    "dateDebut": "2027-02-21",
+    "dateFin": "2027-02-28",
+    "distance": 174559.45,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82709388",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Tournoi des carnavaliers",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "DIJON"
+  },
+  {
+    "club": {
       "code": "50260193",
       "lat": 44.827305,
       "libelle": "MONTMEYRAN TC",
@@ -423,6 +470,30 @@
     "pratique": "BEACH",
     "tournoiInterne": null,
     "ville": "MARSEILLE 09"
+  },
+  {
+    "club": {
+      "code": "51210383",
+      "lat": 47.329872,
+      "libelle": "BEACH TENNIS DIJON",
+      "lng": 4.998089
+    },
+    "dateDebut": "2027-03-21",
+    "dateFin": "2027-03-21",
+    "distance": 174559.45,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82709390",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Tournoi de Pâques",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "DIJON"
   },
   {
     "club": {
